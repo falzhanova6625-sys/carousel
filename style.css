@@ -1,0 +1,24 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.swiper {
+  width: 100%;
+  padding: 50px 0;
+}
+
+.swiper-slide {
+  background: #f2f2f2;
+  border-radius: 10px;
+  padding: 40px;
+  text-align: center;
+  font-size: 20px;
+}
+
+/* Адаптив */
+@media (min-width: 768px) {
+  .swiper {
+    width: 70%;
+  }
+}
